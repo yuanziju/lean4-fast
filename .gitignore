@@ -1,0 +1,34 @@
+# ===== OS =====
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# ===== IDE/Editor =====
+.vscode/
+.idea/
+*.sublime-*
+
+# ===== Lean / Lake =====
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+*.c
+*.o
+*.trace
+*.server.log
+*.rawtrace
+
+# ===== Logs/Temp =====
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ===== Internal =====
+/.work/
